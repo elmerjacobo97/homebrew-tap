@@ -7,11 +7,11 @@ class Cmac < Formula
   depends_on :macos
 
   if Hardware::CPU.arm?
-    url "https://github.com/elmerjacobo97/cmac/releases/download/v0.1.1/cmac-aarch64-apple-darwin.tar.gz"
-    sha256 "aa45d92b58a0bd70b86866ec6c5e8b347f9c6a0b49a2a1ba5ca7e4af814f500a"
+    url "https://github.com/elmerjacobo97/cmac/releases/download/v0.2.0/cmac-aarch64-apple-darwin.tar.gz"
+    sha256 "3d5c88460eb9a90e811dc3d604d2fbd29e5ba6e1329b0ce11f8a2d3176447667"
   else
-    url "https://github.com/elmerjacobo97/cmac/releases/download/v0.1.1/cmac-x86_64-apple-darwin.tar.gz"
-    sha256 "13598dab0aaabb0e09d99dfde5abb8a21b6e2198c57d99dd4fb904f410a37db7"
+    url "https://github.com/elmerjacobo97/cmac/releases/download/v0.2.0/cmac-x86_64-apple-darwin.tar.gz"
+    sha256 "c3709e50e5c2b426a1b333efbaf17b1be11402844507d494a032eb438ac07633"
   end
 
   def install
